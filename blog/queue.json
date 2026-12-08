@@ -1,17 +1,14 @@
 {
   "site": "https://xn--90af3acbk.site",
   "updated": "2026-12-08",
-  "awaiting": [
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "priemka-kvartiry-v-novostroyke",
-      "path": "articles/priemka-kvartiry-v-novostroyke.md",
       "title": "Приёмка квартиры в новостройке: чек-лист перед подписанием акта",
-      "description": "Приёмка квартиры в новостройке: что взять на осмотр, как проверить площадь, окна, стены и инженерию, как оформить замечания до подписания акта.",
-      "reading_time": "3 мин чтения",
-      "preview_url": "https://xn--90af3acbk.site/blog/preview/511710b58817/priemka-kvartiry-v-novostroyke/"
+      "date": "2026-12-09"
     }
   ],
-  "scheduled": [],
   "published": [
     {
       "slug": "kak-proverit-zastroyschika-novostroyki",
