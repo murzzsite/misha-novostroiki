@@ -1,13 +1,8 @@
 {
   "site": "https://xn--90af3acbk.site",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "ipoteka-ili-rassrochka-ot-zastroyschika",
-      "title": "Ипотека или рассрочка от застройщика: как сравнить при покупке новостройки",
-      "date": "2026-12-16"
-    },
     {
       "slug": "novostroyka-v-moskve-iz-drugogo-goroda",
       "title": "Как купить новостройку в Москве, живя в другом городе",
@@ -20,6 +15,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "ipoteka-ili-rassrochka-ot-zastroyschika",
+      "title": "Ипотека или рассрочка от застройщика: как сравнить при покупке новостройки",
+      "url": "https://xn--90af3acbk.site/blog/ipoteka-ili-rassrochka-ot-zastroyschika/",
+      "date": "2026-12-16"
+    },
     {
       "slug": "priemka-kvartiry-v-novostroyke",
       "title": "Приёмка квартиры в новостройке: чек-лист перед подписанием акта",
