@@ -1,13 +1,8 @@
 {
   "site": "https://xn--90af3acbk.site",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "novostroyka-v-moskve-iz-drugogo-goroda",
-      "title": "Как купить новостройку в Москве, живя в другом городе",
-      "date": "2026-12-23"
-    },
     {
       "slug": "prosmotr-novostroyki-chto-smotret",
       "title": "Первый просмотр новостройки: что смотреть кроме планировки и вида",
@@ -15,6 +10,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "novostroyka-v-moskve-iz-drugogo-goroda",
+      "title": "Как купить новостройку в Москве, живя в другом городе",
+      "url": "https://xn--90af3acbk.site/blog/novostroyka-v-moskve-iz-drugogo-goroda/",
+      "date": "2026-12-23"
+    },
     {
       "slug": "ipoteka-ili-rassrochka-ot-zastroyschika",
       "title": "Ипотека или рассрочка от застройщика: как сравнить при покупке новостройки",
