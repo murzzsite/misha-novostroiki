@@ -139,6 +139,22 @@
   });
   updateBar();
 
+  // Only label the current link. Never pass a raw URL, ad IDs or user-entered tags.
+  function linkLabel(search) {
+    const params = new URLSearchParams(search);
+    const sources = params.getAll('utm_source');
+    const unknown = 'Без распознанной метки';
+    if (sources.length > 1) return unknown;
+    if (!sources.length && params.get('yclid')) return 'Яндекс (yclid)';
+    const labels = new Map([
+      ['yandex_direct', 'Яндекс Директ'],
+      ['skate', 'Вторая ссылка (skate)'],
+      ['telegram', 'Telegram'],
+      ['vk', 'ВКонтакте']
+    ]);
+    return labels.get((sources[0] || '').trim().toLowerCase()) || unknown;
+  }
+
   // form
   const form = document.getElementById('leadForm');
   form?.addEventListener('submit', async e => {
@@ -151,6 +167,7 @@
     if (!payload.name || !payload.phone) { alert('Заполните имя и контакт для связи'); return; }
     if (!payload.consent) { alert('Нужно согласие на обработку персональных данных'); return; }
     payload.consent = 'да';
+    payload['Метка перехода'] = linkLabel(window.location.search);
     btn.disabled = true;
     btn.textContent = 'Отправляем...';
     try {
