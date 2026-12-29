@@ -148,7 +148,7 @@
     if (!sources.length && params.get('yclid')) return 'Яндекс (yclid)';
     const labels = new Map([
       ['yandex_direct', 'Яндекс Директ'],
-      ['skate', 'Вторая ссылка (skate)'],
+      ['skate', 'Дополнительная ссылка'],
       ['telegram', 'Telegram'],
       ['vk', 'ВКонтакте']
     ]);
