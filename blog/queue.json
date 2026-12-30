@@ -1,15 +1,15 @@
 {
   "site": "https://xn--90af3acbk.site",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "prosmotr-novostroyki-chto-smotret",
       "title": "Первый просмотр новостройки: что смотреть кроме планировки и вида",
+      "url": "https://xn--90af3acbk.site/blog/prosmotr-novostroyki-chto-smotret/",
       "date": "2026-12-30"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "novostroyka-v-moskve-iz-drugogo-goroda",
       "title": "Как купить новостройку в Москве, живя в другом городе",
